@@ -10,7 +10,7 @@
 | JsonPath  | да           | Путь к JSON с описанием правок |
 
 ```powershell
-python "$env:USERPROFILE\.dsh\skills\form-edit/scripts/form-edit.py" -FormPath "<путь>" -JsonPath "<путь>"
+python "$env:USERPROFILE\.dsh\skills\form-edit\scripts\form-edit.py" -FormPath "<путь>" -JsonPath "<путь>"
 ```
 
 ## Что можно править
@@ -248,5 +248,5 @@ python "$env:USERPROFILE\.dsh\skills\form-edit/scripts/form-edit.py" -FormPath "
 
 1. Сначала выбери создание или доработку типовой формы через соответствующий навык; эта справка описывает только применение правок к существующему `Form.xml`.
 2. `form-info` — проверь имена элементов, реквизитов и команд.
-3. Подготовь JSON и применяй скрипт `form-edit.py`; проверь сводку применённых изменений.
-4. Запусти `form-validate`; для изменений CFE также `cfe-validate`.
+3. Подготовь JSON и примени скрипт `form-edit.py`; проверь сводку применённых изменений.
+4. `form-validate`; для изменений CFE также `cfe-validate`.

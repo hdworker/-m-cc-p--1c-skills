@@ -1,7 +1,6 @@
 ---
 name: form-edit
 description: Роутер для форм 1С: выбери создание новой формы или доработку типовой формы.
-disable-model-invocation: true
 ---
 
 # form-edit — выбор маршрута

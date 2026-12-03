@@ -50,6 +50,8 @@
     "form-compile",
     "form-decompile",
     "form-edit",
+    "form-edit-create-own-form",
+    "form-edit-extend-typical-form",
     "form-info",
     "form-patterns",
     "form-remove",
